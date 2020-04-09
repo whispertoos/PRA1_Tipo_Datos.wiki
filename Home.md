@@ -5,6 +5,6 @@ En este repositorio podrás encontrar los siguientes ficheros:
 2. Código en Python del robot para hacer el scraping de la página de la Bolsa de Madrid.
 3. Dataset obtenido con los valores del IBEX 35 en diferentes sesiones.  
 
-Los autores de esta práctica son los alumnos de la UOC:
-   XAVIER RICCI VOLTAS. 
+Los autores de esta práctica son los alumnos de la UOC:  
+   XAVIER RICCI VOLTAS.   
    GUILLERMO MONZÓN DELGADO.  
